@@ -1,0 +1,38 @@
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  border: 2px solid var(--color-text);
+  border-radius: 12px;
+}
+
+.unread {
+  background-color: var(--color-primary-500);
+  color: var(--color-on-primary);
+}
+
+.read {
+  background-color: #f7e0f1;
+  color: #333;
+}
+
+.message {
+  margin: 0;
+  font-size: var(--font-size-sm);
+}
+
+.date {
+  font-size: 11px;
+  opacity: 0.8;
+}
