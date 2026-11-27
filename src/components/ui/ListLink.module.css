@@ -1,0 +1,16 @@
+.item {
+  display: block;
+  width: 90%;
+  padding: var(--space-3);
+  border: 2px solid var(--color-text);
+  border-radius: var(--radius-md);
+  color: #fff;
+  text-align: center;
+  text-decoration: none;
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.item:hover {
+  transform: scale(1.03);
+  box-shadow: var(--glow-md);
+}

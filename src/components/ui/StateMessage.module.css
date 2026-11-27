@@ -1,0 +1,9 @@
+.message {
+  margin: var(--space-5) 0;
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.error {
+  color: var(--color-danger);
+}

@@ -1,0 +1,66 @@
+/* Design tokens do SkillSwap — única fonte de verdade para cores, espaçamento e efeitos. */
+:root {
+  /* Superfícies */
+  --color-bg: #111111;
+  --color-surface: #222222;
+  --color-surface-2: #333333;
+  --color-border: #444444;
+
+  /* Texto */
+  --color-text: #f0f8ff;
+  --color-text-muted: #b8b8c4;
+  --color-on-primary: #ffffff;
+
+  /* Marca (roxo neon) */
+  --color-primary-300: #d8b4fe;
+  --color-primary-400: #bc72fd;
+  --color-primary-500: #9720ff;
+  --color-primary-700: #5500cc;
+  --color-card: #9a6ccf;
+
+  /* Feedback */
+  --color-danger: #f44336;
+  --color-danger-hover: #d32f2f;
+  --color-success: #2e9d4f;
+
+  /* Glow (efeito de assinatura) */
+  --glow-color: 151, 32, 255;
+  --glow-sm: 0 0 10px rgba(var(--glow-color), 0.8);
+  --glow-md: 0 0 10px rgba(var(--glow-color), 0.8), 0 0 20px rgba(var(--glow-color), 0.9);
+  --glow-lg: 0 0 10px rgba(var(--glow-color), 0.8), 0 0 20px rgba(var(--glow-color), 0.9),
+    0 0 30px rgba(var(--glow-color), 1);
+  --text-glow: 0 0 10px rgba(var(--glow-color), 0.8), 0 0 20px rgba(var(--glow-color), 0.9),
+    0 0 30px rgba(var(--glow-color), 1);
+
+  /* Espaçamento (base 4px) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+
+  /* Raios */
+  --radius-sm: 5px;
+  --radius-md: 10px;
+  --radius-lg: 15px;
+  --radius-xl: 20px;
+  --radius-full: 9999px;
+
+  /* Tipografia */
+  --font-family: Arial, Helvetica, sans-serif;
+  --font-size-sm: 14px;
+  --font-size-md: 16px;
+  --font-size-lg: 18px;
+  --font-size-xl: 24px;
+  --font-size-2xl: 28px;
+  --font-size-3xl: 35px;
+
+  /* Layout */
+  --container-max: 1000px;
+  --navbar-height: 72px;
+
+  /* Movimento */
+  --transition: 0.3s ease;
+}
