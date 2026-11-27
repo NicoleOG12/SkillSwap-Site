@@ -56,7 +56,7 @@
 
 <h2>✨ Acesse o Site</h2>
 <p>Entre no <strong>SkillSwap</strong> e descubra oportunidades ou encontre talentos incríveis!</p>
-<h3>👉 <a href="https://skill-swap-site.vercel.app/" target="_blank" rel="noopener noreferrer">Acesse o SkillSwap agora!</a></h3>
+<h3>👉 <a href="https://skillswap-site.vercel.app/" target="_blank" rel="noopener noreferrer">Acesse o SkillSwap agora!</a></h3>
 
 <hr>
 
