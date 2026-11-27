@@ -1,0 +1,44 @@
+.facts {
+  margin: var(--space-5) 0;
+}
+
+.fact {
+  display: flex;
+  gap: var(--space-2);
+  margin-bottom: var(--space-2);
+}
+
+.fact dt {
+  font-weight: bold;
+}
+
+.fact dt::after {
+  content: ':';
+}
+
+.fact dd {
+  margin: 0;
+}
+
+.heading {
+  margin: var(--space-5) 0 var(--space-2);
+  color: #fff;
+  text-shadow: 0 0 8px #6a00ff;
+}
+
+.text {
+  margin: 0 0 var(--space-1);
+  color: #fff;
+  line-height: 24px;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+}
+
+.actions > * {
+  flex: 1 1 200px;
+}

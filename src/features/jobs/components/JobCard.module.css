@@ -1,0 +1,29 @@
+.card {
+  display: block;
+  height: 200px;
+  padding: var(--space-4);
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--color-card);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+  transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: var(--glow-md);
+}
+
+.title {
+  margin: var(--space-3) 0;
+  font-size: var(--font-size-lg);
+  text-shadow: var(--text-glow);
+}
+
+.description {
+  margin: 0;
+  color: #f2f2f2;
+  font-size: 12px;
+}
